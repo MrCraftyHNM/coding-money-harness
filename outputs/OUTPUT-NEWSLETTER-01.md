@@ -1,0 +1,4 @@
+# OUTPUT-NEWSLETTER-01 - Newsletter Welcome + 30 Titles + Magnet (opencode-executable)
+Base: NEWSLETTER | Niche: AI tools for solopreneur | Welcome 5-email sequence + 30-title calendar (146 week streak case) + lead magnet free Notion template + segmentation + sponsorship kit + API spec Claude Code/Notion/n8n/MCP via Beehiiv
+Validation: 30-day 1k subs 35-42 percent open + 1 Ad Network acceptance | Boosts CPL $1.50-3.50 + Ad Network RPM $55-90 finance $35-60 business vs display | $3k Math 75k opens at 40 RPM =3000 (50k subs*40 percent open*4 sends=80k opens ->3200) or 2 sponsors at 1500 + Ad Network 700 | Diversified 3x single-stream
+Evidence: AI Central 60k->300k 449 issues 146 weeks 37-42 percent open $150k Ad Network 5-figure mo doubled revenue active affiliate, Arigato $250k yr 300 issues 200k followers, Beehiiv 100k pubs $50M transactions 2k advertisers $1M mo to pubs, RPM finance $55-90

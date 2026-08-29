@@ -1,0 +1,3 @@
+# STATS-INFLUENCER (operator pasted from Amazon Associates Influencer Dashboard 30-day)
+Followers: 1,240 (eligible >1k), Videos live: 14 (need 3 for onsite), Onsite approval: 2 videos approved on product pages, Offsite clicks 210, Offsite conversions 8 at $34 avg $272 revenue $8.16 at 3%, Onsite views 340, Onsite purchases 5 at $42 avg $210 revenue $2.62 at 1.25% + Creator Connections 1 at 12% $5.04, Total $15.82, Threshold $10 PASS but payout 60 days
+Gate: onsite approval 2 PASS, need 20-50 videos $300-1500 band; BizToolkit $50-300 at 1-10 vids currently $15.82 low but placement on mid-price $15-150 high-traffic needed.

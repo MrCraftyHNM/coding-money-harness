@@ -1,0 +1,6 @@
+# OUTPUT-CANVA-01 - Canva Templates Creative Market/Etsy (opencode-executable)
+Base: CANVA | Pack: 20-asset pack $39 "ship tight" per SellRamp + 3 listings: Etsy ($12.99 best) + Creative Market ($37 best bundles 2.4x uplift) + Gumroad + Canva Creator | Design brief: free elements only per Canva licensing, premium at thumbnail, niche white-glove $99-249 for real estate zip-code farming example | Pricing: single $5-15 pack $12-39 mega $29-79 niche $99-249 [SellRamp]; CM 30% (or 20% +$6) vs Etsy 6.5%+$0.20 vs Canva Creator 35% vs Gumroad 90% | Royalty: $1.75 on $5 Canva vs $4.50 Etsy vs $28.34 CM avg [Roboculator/EliteWealth]
+Validation: 30-day Creative Market approval + 50 sales gate; Elite $47k 18mo $19,872 Canva vs $14,654 CM, 40 designers avg $1,850 CM vs $1,456 Etsy [EliteWealth/EarnifyHub]; 10 sales $150 50 $750 200 $3k at 40+ products $15 avg [EarnifyHub]; Side Blogger $2k+/mo 5yr + Main-Kaleidoscope $5k-6k part-time
+Evidence: Canva 170-200M MAU, CM $104/hr vs Canva $87/hr, Etsy payout 3 days Canva monthly CM $50 min, $6k/mo case Etsy $2,800 Gumroad $1,900
+$3k Math: 106 at $28.34 CM avg =3004; 200 at $15 avg =3000; 375 at $8 Canva avg =3000
+Steps: opencode brief with free-element checklist + share-link template -> Etsy/CM/Gumroad UI -> stats to inputs/STATS-CANVA.md -> loop/LOOP-CANVA-01.md

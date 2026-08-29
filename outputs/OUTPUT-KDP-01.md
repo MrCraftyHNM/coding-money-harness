@@ -1,0 +1,4 @@
+# OUTPUT-KDP-01 - KDP Puzzle Activity Book + Translation (opencode-executable)
+Base: KDP | Interior spec 6x9 114p puzzles/activity + cover brief Midjourney + 7 keywords + BISAC + description + A+ Content | Pricing: $9.99 paperback royalty ~3.70 at 70 percent for 2.99-9.99 + KU KENP 0.00445 avg 2025 (0.005007 Oct high) + Expanded 90-day | Translation DE/FR/ES/IT 1 puzzle -> 3 titles =5 titles case foreign $2k mo
+Validation: 30-day KDP Reports dashboard (15-min updates) orders/KENP + Prior Months Royalties 15th + Payments 60 days | $3k Math 750 at 3 =2250 + KU 1000 full reads 300 KENP at 0.00445 =1335 -> 3585 total | Catalog 20-50 titles compound
+Evidence: SelfPubEmpire July 2026 6975 income 2382 orders 3636 ads 3248 profit, Global Fund $70.3M May $71M July, median $17 per title 3.5 percent >1k, Profitable.app $3.5B cumulative since 2014

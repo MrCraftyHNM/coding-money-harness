@@ -1,0 +1,41 @@
+{
+  "$schema": "https://opencode.ai/registry.json",
+  "version": "1.4",
+  "activeBases": 14,
+  "totalBases": 15,
+  "archived": ["FIVERR"],
+  "bases": [
+    {"rank": 1, "id": "ETSY", "name": "Etsy Digital Products", "platform": "Etsy", "status": "active", "output": "outputs/OUTPUT-ETSY-01.md", "stats": "inputs/STATS-ETSY.md", "loop": "loop/LOOP-ETSY-01.md", "next": "OUTPUT-ETSY-02.md (bundle seasonal)", "evidence": "ElevateHerStudio AU$12,460 854 orders [2025], Citra $2M 500k [EverBee]", "fee": "10-12%", "price": "$8-18 bundle $45", "k3": "215 @ $14 = $3,010"},
+    {"rank": 2, "id": "GUMROAD", "name": "Gumroad Direct Digital Products", "platform": "Gumroad/Payhip/Whop", "status": "active", "output": "outputs/OUTPUT-GUMROAD-01.md", "stats": "inputs/STATS-GUMROAD.md", "loop": "loop/LOOP-GUMROAD-01.md", "next": "OUTPUT-GUMROAD-02.md (Writing $15,750 niche 226 products)", "evidence": "$206M 146k products [InsightRaider 2026]", "fee": "10%+0.50 (13.2% effective)", "price": "$30-49 sweet spot", "k3": "77 @ $39 = $3,003"},
+    {"rank": 3, "id": "NOTION", "name": "Notion/Sheets Template Systems", "platform": "Gumroad+Etsy+Notion Gallery", "status": "active", "output": "outputs/OUTPUT-NOTION-01.md", "stats": "inputs/STATS-NOTION.md", "loop": "loop/LOOP-NOTION-01.md", "next": "Notion suite 8 templates", "evidence": "Easlo $239k 2022 $500k <2yr [Business Insider]", "fee": "10%", "price": "$29 bundle $47", "k3": "104 @ $29 = $3,016"},
+    {"rank": 4, "id": "KDP", "name": "Amazon KDP", "platform": "Amazon KDP", "status": "active", "output": "outputs/OUTPUT-KDP-01.md", "stats": "inputs/STATS-KDP.md", "loop": "loop/LOOP-KDP-01.md", "next": "Translate FR/ES/IT", "evidence": "Global Fund $70.3M May 2026 [KDP Community]", "fee": "30-40%", "price": "$6.99-9.99 royalty $2-4", "k3": "750 @ $3 = $2,250 + KU"},
+    {"rank": 5, "id": "POD", "name": "Print on Demand (pre-made auto-fulfilled)", "platform": "Etsy+Printful/Redbubble/TeePublic/Merch", "status": "active", "output": "outputs/OUTPUT-POD-01.md", "stats": "inputs/STATS-POD.md", "loop": "loop/LOOP-POD-01.md", "next": "100 designs", "evidence": "J.B. $135k 2024 45% margin [Solopreneurship]", "fee": "base $11.69 +9.5%+0.45", "price": "$19.99-24.99 net $5-9", "k3": "500 @ $6 net = $3,000"},
+    {"rank": 6, "id": "FIVERR", "name": "Fiverr/Upwork AI Services", "platform": "Fiverr", "status": "archived", "output": "outputs/OUTPUT-FIVERR-01.md", "stats": "inputs/STATS-FIVERR.md", "loop": "loop/LOOP-FIVERR-01.md", "next": "ARCHIVED — custom orders not allowed", "evidence": "Fiverr Q2 $108.6M +15% [Investors] — retained but CUT", "fee": "20%", "price": "ARCHIVED", "k3": "ARCHIVED"},
+    {"rank": 7, "id": "AFFILIATE", "name": "Affiliate Content Sites + Price-Moment", "platform": "Amazon Associates+Walmart+eBay+CJ", "status": "active", "output": "outputs/OUTPUT-AFFILIATE-01.md", "stats": "inputs/STATS-AFFILIATE.md", "loop": "loop/LOOP-AFFILIATE-01.md", "next": "price history $1.20 EPC", "evidence": "EarnifyHub $3,012 105 articles [2026], Jordan $40k/mo", "fee": "1.75-8% Amazon 4% Walmart", "price": "EPC $0.38-1.12", "k3": "6k clicks @ $0.50 = $3,000"},
+    {"rank": 8, "id": "NEWSLETTER", "name": "Newsletter Media + Ad Network", "platform": "Beehiiv", "status": "active", "output": "outputs/OUTPUT-NEWSLETTER-01.md", "stats": "inputs/STATS-NEWSLETTER.md", "loop": "loop/LOOP-NEWSLETTER-01.md", "next": "finance $90 RPM", "evidence": "AI Central $150k Ad Network 300k [Beehiiv 2026]", "fee": "0% platform + ad 10-15%", "price": "RPM $55-90 finance", "k3": "75k opens @ $40 RPM = $3,000"},
+    {"rank": 9, "id": "YOUTUBE", "name": "Faceless YouTube Automation", "platform": "YouTube YPP", "status": "active", "output": "outputs/OUTPUT-YOUTUBE-01.md", "stats": "inputs/STATS-YOUTUBE.md", "loop": "loop/LOOP-YOUTUBE-01.md", "next": "8 videos", "evidence": "Textify $271k/yr 69.9M views [Flippa], Boring $700k/yr [Fortune]", "fee": "45% YouTube cut", "price": "RPM $8-35", "k3": "375k views @ $8 = $3,000"},
+    {"rank": 10, "id": "COURSE", "name": "Online Courses (Marketplace+Direct)", "platform": "Udemy/Gumroad", "status": "active", "output": "outputs/OUTPUT-COURSE-01.md", "stats": "inputs/STATS-COURSE.md", "loop": "loop/LOOP-COURSE-01.md", "next": "Writing niche $15k", "evidence": "avg $3,306/yr 75% <$1k 1% >$50k [FreshLearn]", "fee": "37% organic 97% coupon 15% Business", "price": "$9.99-19.99 flash", "k3": "155 @ $19.39 (97%) = $3,009"},
+    {"rank": 11, "id": "STOCK", "name": "Stock & Design Assets", "platform": "Creative Market/Adobe Stock", "status": "active", "output": "outputs/OUTPUT-STOCK-01.md", "stats": "inputs/STATS-STOCK.md", "loop": "loop/LOOP-STOCK-01.md", "next": "100 assets", "evidence": "Design $7,365/product 331 sales [InsightRaider]", "fee": "30-40% CM 90% Etsy", "price": "$5-45 per asset", "k3": "200 @ $15 = $3,000"},
+    {"rank": 12, "id": "COMMUNITY", "name": "Paid Community/Membership", "platform": "Whop/Skool", "status": "active", "output": "outputs/OUTPUT-COMMUNITY-01.md", "stats": "inputs/STATS-COMMUNITY.md", "loop": "loop/LOOP-COMMUNITY-01.md", "next": "Whop vs Skool", "evidence": "Whop $400M+ payouts 2025 3x YoY [InsightRaider]", "fee": "Whop 3% vs Gumroad 10%", "price": "$29/mo", "k3": "104 @ $29 = $3,016"},
+    {"rank": 13, "id": "PROMPT", "name": "AI Prompt Packs / Agent Skills", "platform": "PromptBase/Gumroad", "status": "active", "output": "outputs/OUTPUT-PROMPT-01.md", "stats": "inputs/STATS-PROMPT.md", "loop": "loop/LOOP-PROMPT-01.md", "next": "OUTPUT-PROMPT-02.md agent skills $9.99 10x less crowded (4,400 vs 43.5k) DONE v1.4", "evidence": "310k prompts median $5.99 91% ≤$10 [CartMango 2026-07-30], agent skills $9.99 4,400 vs 43.5k", "fee": "PromptBase 20% (0% own link) vs Gumroad 10%+0.50", "price": "$9.99 skills vs $3.99 trending", "k3": "376 @ $7.99 net ($9.99 80%) = $3,004"},
+    {"rank": 14, "id": "CANVA", "name": "Canva Templates Premium", "platform": "Creative Market/Etsy/Canva Creator", "status": "active", "output": "outputs/OUTPUT-CANVA-01.md", "stats": "inputs/STATS-CANVA.md", "loop": "loop/LOOP-CANVA-01.md", "next": "Canva $37 bundle (niche $99)", "evidence": "EliteWealth $47k 18mo $19,872 vs $14,654 [2025], 40 designers $1,850 vs $1,456 +27%", "fee": "CM 30-40% vs Etsy 6.5% vs Canva Creator 35%", "price": "$7-19 single $37 bundle", "k3": "106 @ $28.34 CM avg = $3,004"},
+    {"rank": 15, "id": "INFLUENCER", "name": "Amazon Influencer Storefront + Onsite", "platform": "Amazon Influencer Program", "status": "active", "output": "outputs/OUTPUT-INFLUENCER-01.md", "stats": "inputs/STATS-INFLUENCER.md", "loop": "loop/LOOP-INFLUENCER-01.md", "next": "Influencer 50 videos", "evidence": "Onsite 0.5-4% Table A [Amazon], boost 330k $126k +419% [Ainfluencer]", "fee": "Onsite ~half offsite + Connections 10-50%", "price": "Onsite $1.25-2.25 half off $3-4.50", "k3": "500 purchases @ $6 blended = $3,000"}
+  ],
+  "outputsActive": 14,
+  "outputsTotal": 15,
+  "nextMostExpandable": "PROMPT Agent Skills $9.99 10x less crowded — OUTPUT-PROMPT-02.md DONE v1.4 (next: Canva $37 bundle, Influencer 50 videos, POD 100 designs, affiliate $1.20 EPC, newsletter $90 RPM, Etsy bundle, Gumroad Writing $15,750)",
+  "harness": {
+    "agents": 17,
+    "harnessAgents": 5,
+    "skills": 5,
+    "commands": 11,
+    "plugins": 3,
+    "watcher": true,
+    "compaction": true,
+    "autoupdate": true,
+    "agentsMdLines": 155,
+    "opencodeJsonLines": 785,
+    "opencodeVersion": "1.18.24",
+    "lastAudit": "v1.4"
+  }
+}

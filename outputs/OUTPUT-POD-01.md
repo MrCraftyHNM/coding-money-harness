@@ -1,0 +1,4 @@
+# OUTPUT-POD-01 - POD 5 briefs cross-list Redbubble TeePublic Etsy (opencode-executable)
+Base: POD | 5 trademark-clean niches USPTO check via Trendlytic $9 + design prompts Midjourney + title 50 tags + cross-list sheet | Pricing: Redbubble $2.50-4 default 20 percent markup, TeePublic $4 off $2 on-sale, Merch Creator $2.44 on 19.99 -> Premium $5.27, Etsy+Printful base $11.69 +9.5 percent +0.45 net $5-9 at 24.99
+Validation: 90-day indexing wait 2-3mo first sale danger zone month3 quit -> need 100 designs before judging 5+ per week | 15-25 percent designs ever sell 5-10 percent drive most | Cross-list 3x for 20 percent work | $3k Math 500 at 6 net =3000 or 750 at 4 =3000 | Seasonality 4x Q4 Nov21k Dec28k vs Apr6.9k
+Evidence: J.B. LoveEatTravelRepeat $168.8k lifetime $135k 2024 45 percent margin, Trendlytic $4 tee needs 250 sales for $1k, MerchTitans Etsy 450M vs Redbubble 35M visits, Wealthvieu 60 percent $0-10 under 25 designs top1 percent 1k-5k designs $2k-10k
