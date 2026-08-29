@@ -1,6 +1,10 @@
 # HARNESS-AUDIT — Verified opencode Research Harness
 
-**Date:** 2026-08-28T03:50:00Z — Updated 2026-08-28T04:30:00Z v1.1 (15 bases) — Updated 2026-08-28T05:15:00Z v1.2 (15 total, 14 active — Rank 6 CUT / ARCHIVED) — Updated 2026-08-28T12:30:00Z v1.3 (MIT-clear P0: watcher/compaction + AGENTS.md 155 lines) — Updated 2026-08-28T17:00:00Z v1.4 (P1 hardening: loop-status/quality-gate + registry.json + PROMPT-02 agent skills $9.99) — Updated 2026-08-28T18:30:00Z v1.5 (lean fork github-api-search.ts 54 lines + skill 27 lines + GITHUB-RESOURCES-OPENCHAMBER 350 lines, LOCAL→REMOTE 7+17 resources)
+**Date:** 2026-08-28T03:50:00Z — Updated 2026-08-28T04:30:00Z v1.1 (15 bases) — Updated 2026-08-28T05:15:00Z v1.2 (15 total, 14 active — Rank 6 CUT / ARCHIVED) — Updated 2026-08-28T12:30:00Z v1.3 (MIT-clear P0: watcher/compaction + AGENTS.md 155 lines) — Updated 2026-08-28T17:00:00Z v1.4 (P1 hardening: loop-status/quality-gate + registry.json + PROMPT-02 agent skills $9.99) — Updated 2026-08-28T18:30:00Z v1.5 (lean fork github-api-search.ts 54 lines + skill 27 lines + GITHUB-RESOURCES-OPENCHAMBER 350 lines, LOCAL→REMOTE 7+17 resources) — **Updated 2026-08-29T11:00Z worktree `research/plugins 9901102` nested always 675/554/90 plugins 7-step parity + AGENTS.md 155 hub**
+**Branch:** `research/plugins` (`C:\Users\Mr_AI\CodingRevenue\worktrees\research` nested) — `main b086b72` → `9901102` — `worktrees/research` `worktrees/*` watcher ignored
+**Purpose:** Verified harness audit — **durable project memory vs generation context split per AGENTS.md v1.4 155 lines hub** — proves 14/14 PASS anti-drift
+**Version:** v1.5 → v1.6 nested (watcher 10+2 globs `worktrees/*` + `.worktrees/*` `reserved:10000` `autoupdate:true` `opencode 1.18.24`) — 17 agents 36 deny intact
+**Scope:** `C:\Users\Mr_AI\CodingRevenue\worktrees\research` + `C:\Users\Mr_AI\.config\opencode\` 786 lines watcher/compaction — boundary `CodingRevenue\*` allow `* rm *` deny `mv` allow
 **Operator:** solo 1-person no-code via opencode subscription only
 **Goal checked:** RESEARCH -> OUTPUT -> LOOP -> RESEARCH continuous cycle toward $3,000/month; research-only, no revenue collection
 **Boundaries:** `C:\Users\Mr_AI\CodingRevenue\` and `C:\Users\Mr_AI\.config\opencode\` only (respects denies)

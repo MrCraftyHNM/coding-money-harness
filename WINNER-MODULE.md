@@ -1,9 +1,13 @@
 # WINNER-MODULE — Condensed Action Plan (Research-to-Harness)
 
-**Date:** 2026-08-28T18:30Z (UTC) — v1.0 winner condensation
+**Date:** 2026-08-28T18:30Z (UTC) — v1.0 winner condensation — **Updated:** 2026-08-29T11:00Z worktree `research/plugins 9901102` nested always
+**Branch:** `research/plugins` (`C:\Users\Mr_AI\CodingRevenue\worktrees\research` nested) — `main b086b72` → `9901102` — worktree `C:/Users/Mr_AI/CodingRevenue/worktrees/research`
+**Purpose:** Condensed Action Plan 8 headings for copy-paste next steps — **durable project memory vs generation context split per AGENTS.md v1.4 155 lines hub**
+**Version:** v1.5 (lean fork `github-api-search 54 lines` + `registry 14 active`) — audit v1.5 14/14 PASS — `opencode 1.18.24`
+**Scope:** `C:\Users\Mr_AI\CodingRevenue\worktrees\research` + `C:\Users\Mr_AI\.config\opencode\` 786 lines watcher 10 globs + `worktrees/*` compaction `reserved:10000` `autoupdate:true` + `worktrees/research` nested — boundary `CodingRevenue\*` allow `* rm *` deny
 **Goal:** $3,000/mo solo 1-person no-code via opencode alone, pre-made completed work only (no custom orders)
 **Basis condensed:** `C:\Users\Mr_AI\.config\opencode\` (opencode.json 785 lines watcher/compaction/autoupdate + AGENTS.md 155 lines + 17 agents 6 skills + README + 11 commands loop-status/quality-gate + 4 plugins github-api-search lean 54 lines + skill 27 lines) + `C:\Users\Mr_AI\CodingRevenue\` (RESEARCH.md 14 active/15 total FIVERR CUT POD ACTIVE 180 lines, HARNESS-AUDIT v1.5 14/14 PASS, GITHUB-HARNESS-RESEARCH 98KB 80 slots 28 repos 18 parts, GITHUB-HARNESS-1000-MIT 95KB 170 slots 9 PASS MIT>=1000, HARNESS-DIFF v1.1 40KB survive vs LOST, GITHUB-RESOURCES-OPENCHAMBER 53KB LOCAL 7 vs REMOTE 17 + wiring skel 80 lines, registry.json 14 active, outputs 17 top/20 recurse/inputs 16/loop 16 with PROMPT-02)
-**Constraint:** research-to-harness only additive (never delete deny list), delegate-first, evidence URL+date+numbers mandatory, module ready for copy-paste next steps.
+**Constraint:** research-to-harness only additive (never delete deny list `rm/Remove-Item/del/erase/rmdir/unlink/shred` 36 deny `mv` allow), delegate-first, evidence URL+date+numbers mandatory, module ready for copy-paste next steps — **anti-drift durable vs generation `~/.local/share/opencode/tool-output/*.jsonl` compaction**
 
 ---
 
