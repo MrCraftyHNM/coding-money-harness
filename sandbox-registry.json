@@ -78,6 +78,21 @@
         "field_b",
         "field_c"
       ]
+    },
+    "plugins/research-by-design": {
+      "root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/plugins/research-by-design",
+      "max": 114,
+      "gate": 0.9
+    },
+    "plugins/github-api-search": {
+      "root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/plugins/github-api-search",
+      "max": 12,
+      "gate": 0.9
+    },
+    "plugins/research-harness": {
+      "root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/plugins/research-harness",
+      "max": 12,
+      "gate": 0.9
     }
   }
 }
