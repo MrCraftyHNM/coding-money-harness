@@ -22,5 +22,23 @@ description: 100% Research by Design — 7-step 12-cell web research with fan-ou
 
 **Verification:** `Test-Path references/dag.md` → True, `opencode debug config` shows `[research-by-design]`, plugin `research-by-design.ts` 554 lines, docs `AGENTS-DETAILS.md` durable memory.
 
-**Details moved from AGENTS.md 219→155:** Extended examples, change log, extended verification, 7-step/12-cell specifics now live in `references/dag.md` + `docs/AGENTS-DETAILS.md` (durable, not generation jsonl) — branch research/plugins e49c51b anti-drift 2026-08-29.
+**Details moved from AGENTS.md 219→155:** Extended examples, change log, extended verification, 7-step/12-cell specifics now live in `references/dag.md` + `C:/Users/Mr_AI/CodingRevenue-worktree-research/docs/AGENTS-DETAILS.md` (durable, not generation jsonl).
 
+## Install
+```powershell
+gh --version # 2.92.0 5000/hr tier (60/hr fallback)
+opencode plugin install research-by-design
+opencode debug config # verify file://
+```
+
+## Usage
+```ts
+{ goal: "pre-made solo", queries: ["pricing revenue", "paying customers", "stars:>100 license:mit", "API endpoint", "solo no-code"] }
+```
+
+## Config
+```json
+{ "sandbox": { "registry": "~/.config/opencode/sandbox-registry.json", "capacity_gate": 0.9 } }
+```
+
+\
