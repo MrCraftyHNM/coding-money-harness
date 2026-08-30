@@ -1,0 +1,32 @@
+{
+  "workspace_root": "C:/Users/Mr_AI/CodingRevenue",
+  "enforce_module_capacity": true,
+  "allow_unnest_only_at_capacity": true,
+  "capacity_gate": 0.9,
+  "parts": {
+    "docs": {
+      "root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/docs",
+      "max": 187,
+      "gate": 0.9,
+      "fields": ["Date", "Branch", "Purpose", "Version", "Scope", "Constraint", "Basis"]
+    },
+    "skills/research-by-design": {
+      "root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/skills/research-by-design",
+      "max": 114,
+      "gate": 0.9,
+      "fields": ["blueprint_id", "taxonomy_id", "variant_ids", "auth", "method", "field", "metric", "minute", "winner", "watcher", "queue", "verify"]
+    },
+    "plugins": {
+      "root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/plugins",
+      "max": 12,
+      "gate": 0.9,
+      "fields": ["query", "paginate", "fetch", "evidence", "ranking", "refine", "loop", "watcher", "compaction", "deny", "worktrees", "registry"]
+    },
+    "outputs": {
+      "root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/outputs",
+      "max": 150,
+      "gate": 0.9,
+      "fields": ["title", "tags", "description", "pricing", "image", "validation"]
+    }
+  }
+}
