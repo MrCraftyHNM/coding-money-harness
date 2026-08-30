@@ -70,7 +70,7 @@
       ]
     },
     "test-module": {
-      "root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/test-module",
+      "root": "C:/Users/Mr_AI/.config/opencode/test-modules/test-module",
       "max": 12,
       "gate": 0.9,
       "fields": [
