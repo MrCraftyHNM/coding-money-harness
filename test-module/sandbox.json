@@ -1,0 +1,11 @@
+{
+  "module_part_root": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/test-module",
+  "max": 12,
+  "gate": 0.9,
+  "fields": [
+    "field_a",
+    "field_b",
+    "field_c"
+  ],
+  "active_cwd": "C:/Users/Mr_AI/CodingRevenue/worktrees/research/test-module"
+}
