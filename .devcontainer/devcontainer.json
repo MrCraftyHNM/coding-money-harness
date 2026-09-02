@@ -1,0 +1,16 @@
+{
+  "name": "coding-money-harness",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "postCreateCommand": "curl -fsSL https://opencode.ai/install | bash && tar -xzf publish/opencode-research-by-design-v1.0.0.tar.gz -C ~/.config/opencode/ && tar -xzf publish/opencode-github-api-search-v1.0.0.tar.gz -C ~/.config/opencode/ && tar -xzf publish/opencode-research-harness-v1.0.0.tar.gz -C ~/.config/opencode/ && opencode debug config",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "README.md",
+        "plugins/research-by-design/README.md"
+      ]
+    }
+  }
+}
