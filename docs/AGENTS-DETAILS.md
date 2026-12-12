@@ -185,3 +185,10 @@ All three are additive top-level fields; never delete deny list. HARNESS-AUDIT.m
 ---
 
 *End of AGENTS-DETAILS.md — durable project memory additive, never delete. Hub stays 155 lean generation context. 7-step 12-cell specifics live here + SKILL references/dag.md, not generation jsonl.*
+
+
+---
+
+## Support
+
+<a href="https://www.buymeacoffee.com/mrcrafty"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%F0%9F%8D%BA&slug=mrcrafty&button_colour=4fd64c&font_colour=000000&font_family=Lato&outline_colour=000000&coffee_colour=FFDD00" alt="Buy me a coffee" /></a>
